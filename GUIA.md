@@ -1,5 +1,7 @@
 # Guía paso a paso — Proyecto DB Musical
 
+Video de apoyo https://youtu.be/x5Rh6cDBoy0
+
 > JavaFX + Oracle Database, explicado para estudiantes de **primer año**.
 > Acá está TODO lo que hicimos, por qué lo hicimos, y qué falta.
 >
