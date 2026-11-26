@@ -1,0 +1,12 @@
+### Mac OS ###
+.DS_Store
+
+### Dependencias / artefactos ###
+node_modules/
+out/
+
+### Maven / IDE (los proyectos Java ya tienen los suyos) ###
+target/
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,1 @@
+Instrumento es el objeto que viaja entre capas. [[slnc 250]] ID, nombre, descripción, tipo y precio. Dos constructores normales, sin encadenamientos raros. [[slnc 300]] Y el precio con IVA se calcula acá: cien mil se vuelven ciento diecinueve mil. No lo guardamos en la base.

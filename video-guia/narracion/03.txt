@@ -1,0 +1,1 @@
+Primero, prender la base. [[slnc 250]] Entrás a la carpeta, corré docker compose up -d, y esperá a que diga healthy. [[slnc 300]] localhost, puerto mil quinientos veintiuno, servicio FREEPDB1, usuario system. El driver ojdbc ya viene en el pom.

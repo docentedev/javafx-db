@@ -1,0 +1,1 @@
+El repository es el que se come el error. [[slnc 300]] Viene una SQLException con un ORA horrible, la intercepta, la deja guardada para debugging, y le tira al controller un mensaje limpio: no se pudo crear el instrumento. [[slnc 300]] El controller ni siquiera importa java punto sql.

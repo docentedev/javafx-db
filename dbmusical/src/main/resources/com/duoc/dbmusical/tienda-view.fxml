@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="12.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.duoc.dbmusical.controller.TiendaController">
+    <padding>
+        <Insets bottom="16.0" left="16.0" right="16.0" top="16.0"/>
+    </padding>
+    <children>
+        <Label text="Mantenedor de Instrumentos"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <GridPane hgap="10.0" vgap="8.0">
+            <children>
+                <Label text="Nombre:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+                <TextField fx:id="txtNombre" promptText="Ej. Guitarra"
+                           GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+                <Label text="Descripción:" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+                <TextField fx:id="txtDescripcion" promptText="Ej. Guitarra acústica"
+                           GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+                <Label text="Tipo:" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+                <TextField fx:id="txtTipo" promptText="cuerda, viento, percusivo..."
+                           GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+                <Label text="Precio (CLP):" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+                <TextField fx:id="txtPrecio" promptText="Ej. 89990"
+                           GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+
+                <HBox spacing="8.0" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                    <children>
+                        <Button fx:id="btnCrear" text="Crear" onAction="#onCrearClick"/>
+                        <Button text="Listar" onAction="#onListarClick"/>
+                        <Button text="Nuevo" onAction="#onNuevoClick"/>
+                    </children>
+                </HBox>
+            </children>
+        </GridPane>
+
+        <Label fx:id="lblMensaje" text=""/>
+
+        <TableView fx:id="tablaInstrumentos" VBox.vgrow="ALWAYS">
+            <columns>
+                <TableColumn fx:id="colId" text="ID" prefWidth="60.0"/>
+                <TableColumn fx:id="colNombre" text="Nombre" prefWidth="160.0"/>
+                <TableColumn fx:id="colDescripcion" text="Descripción" prefWidth="200.0"/>
+                <TableColumn fx:id="colTipo" text="Tipo" prefWidth="120.0"/>
+                <TableColumn fx:id="colPrecio" text="Precio" prefWidth="110.0"/>
+                <TableColumn fx:id="colPrecioConIva" text="Precio + IVA (19%)" prefWidth="140.0"/>
+                <TableColumn fx:id="colAcciones" text="Acciones" prefWidth="170.0"/>
+            </columns>
+            <placeholder>
+                <Label text="No hay instrumentos registrados."/>
+            </placeholder>
+        </TableView>
+    </children>
+</VBox>

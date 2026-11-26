@@ -1,0 +1,1 @@
+El DAO es el cocinero: el único que escribe SQL. [[slnc 300]] La interfaz dice qué se puede hacer; la implementación dice cómo. Cuatro métodos: listar, crear, actualizar y eliminar. [[slnc 300]] Siempre con PreparedStatement y try with resources. Nada de armar el SQL a concatenaciones.

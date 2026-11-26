@@ -1,0 +1,1 @@
+Crear la tabla sin borrar nada: eso es idempotente. [[slnc 300]] Se intenta el CREATE, y si Oracle dice ORA cero cero novecientos cincuenta y cinco, ya existe, se ignora. [[slnc 300]] Cualquier otro error se relanza. Y ojo con el punto y coma del END.

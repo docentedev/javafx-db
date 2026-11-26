@@ -1,0 +1,1 @@
+Acá todos se tragan el error. [[slnc 300]] Si escribís arroba localhost, dos puntos, mil quinientos veintiuno, dos puntos, FREEPDB1, Java cree que es un SID. [[slnc 350]] Y el listener responde: no lo conozco. Con dos barras y una barra antes del nombre, conecta al toque.

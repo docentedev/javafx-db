@@ -1,0 +1,1 @@
+Antes de tocar código, mirá el mapa. [[slnc 250]] La vista muestra, el controller decide, el repository traduce los errores, y el DAO habla con Oracle. [[slnc 300]] El objeto instrumento viaja entre todos. Regla de oro: el controller nunca ve SQL.

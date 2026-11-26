@@ -1,0 +1,1 @@
+Y la pantalla: listar, crear, editar y eliminar. [[slnc 250]] La tabla muestra el precio con IVA como campo calculado. El botón Editar trae los datos al formulario, y el Guardar decide entre crear o actualizar. [[slnc 300]] Eliminar pregunta primero con un Alert; si cancelás, no se borra nada.
